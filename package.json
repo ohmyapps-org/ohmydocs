@@ -1,6 +1,6 @@
 {
   "name": "ohmydocs",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "OhMyDocs! — Eternum Edition. Local-first editorial-grade document editor.",
   "type": "module",
@@ -13,7 +13,9 @@
     "format": "oxfmt .",
     "format:check": "oxfmt --check .",
     "typecheck": "bun check",
-    "prepare": "husky"
+    "prepare": "husky",
+    "test": "bun test --pass-with-no-tests",
+    "check": "bun run typecheck && bun run lint && bun run format:check && bun run test"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
